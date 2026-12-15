@@ -1,5 +1,5 @@
 \input texinfo  @c -*-texinfo-*-
-@documentencoding ISO-8859-1
+@documentencoding UTF-8
 @setfilename hurd.info
 
 @c FIXME: might it be useful to have a glossary?
