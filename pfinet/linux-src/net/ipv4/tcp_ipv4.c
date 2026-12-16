@@ -1283,6 +1283,9 @@ int tcp_v4_conn_request(struct sock *sk, struct sk_buff *skb, __u32 isn)
 		BACKLOG(sk)++;
 	}
 
+	if (sk->ack_backlog > sk->max_ack_backlog)
+		goto dropbacklog;
+
 	req = tcp_openreq_alloc();
 	if (req == NULL) {
 		goto dropbacklog;
