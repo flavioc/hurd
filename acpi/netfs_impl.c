@@ -99,7 +99,7 @@ get_dirents (struct acpifs_dirent *dir,
       hdr.d_type = entry_type;
 
       memcpy (p, &hdr, DIRENT_NAME_OFFS);
-      strncpy (p + DIRENT_NAME_OFFS, e->name, name_len);
+      memcpy (p + DIRENT_NAME_OFFS, e->name, name_len + 1);
       p += sz;
     }
 
