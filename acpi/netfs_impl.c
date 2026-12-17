@@ -89,7 +89,7 @@ get_dirents (struct acpifs_dirent *dir,
       int entry_type;
 
       e = dir->dir->entries[i + first_entry];
-      name_len = strlen (e->name) + 1;
+      name_len = strlen (e->name);
       sz = DIRENT_LEN (name_len);
       entry_type = IFTODT (e->stat.st_mode);
 
